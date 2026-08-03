@@ -651,6 +651,15 @@ const WORKOUTS={
 };
 function todaysWorkout(){
   const d=new Date(); const wd=d.getDay();
+  if(tkey()==="2026-08-03"){
+    return {tag:"Setup day", title:"No training today", sub:"The plan starts tomorrow. Today builds the runway.",
+      list:["Buy the weighing scale; add desk shakes, roasted chana, paneer, milk and smoothie fruit to the order",
+            "Deploy this site and add it to your home screen",
+            "Sunday-style prep: soak sprouts, chilla batter, boil eggs if wanted",
+            "Set two alarms: 9:00 am wake, 12:15 am wind-down",
+            "Tonight the phone charges across the room",
+            "In bed by 1 am even if not sleepy; a short night tonight makes tomorrow's 9 am work"]};
+  }
   if(wd===5 && tkey()<="2026-08-09"){
     return {...WORKOUTS[5], tag:"First gym session", sub:"7:15 pm. Ask the staff to set the machines for you; everyone does."};
   }
